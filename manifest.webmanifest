@@ -1,0 +1,25 @@
+{
+  "name": "Rørleggermesteren Oslo AS",
+  "short_name": "Rørleggermes",
+  "description": "Rørleggermesteren Oslo AS er et rørleggerfirma i Oslo. Ring oss eller send en e-post og fortell hva du trenger hjelp til med rør, vann eller avløp.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e3a57",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
